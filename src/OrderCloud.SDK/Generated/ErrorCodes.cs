@@ -386,6 +386,15 @@ namespace OrderCloud.SDK
 			/// <summary>Username or email is required.</summary>
 			public const string UsernameOrEmailRequired = "OneTimePasswordRequest.UsernameOrEmailRequired";
 		}
+		public static class OpenIdConnect
+		{
+			/// <summary>Unsupported response_type. Omit response_type or set it to code.</summary>
+			public const string UnsupportedResponseType = "OpenIdConnect.UnsupportedResponseType";
+			/// <summary>A valid code_challenge is required when response_type is code.</summary>
+			public const string CodeChallengeRequired = "OpenIdConnect.CodeChallengeRequired";
+			/// <summary>Unsupported code_challenge_method. Only S256 is supported.</summary>
+			public const string UnsupportedCodeChallengeMethod = "OpenIdConnect.UnsupportedCodeChallengeMethod";
+		}
 		public static class Order
 		{
 			/// <summary>Order search index is being built. Please try again later.</summary>

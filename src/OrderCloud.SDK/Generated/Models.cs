@@ -1937,7 +1937,7 @@ namespace OrderCloud.SDK
 		/// <summary>A secret string from the Identity Provider that grants access to get JWT tokens.</summary>
 		[Required]
 		public string ConnectClientSecret { get => GetProp<string>("ConnectClientSecret"); set => SetProp<string>("ConnectClientSecret", value); }
-		/// <summary>A URL on your front-end ordering site where users will be redirected after they authenticate through the Identity Provider. Supports placeholders: {0} = OrderCloud access token, {1} = IdP access token, {2} = appStartPath, {3} = OrderCloud refresh token, {4} = IdP refresh token (if available).</summary>
+		/// <summary>A URL on your front-end ordering site where users will be redirected after they authenticate through the Identity Provider. Supports placeholders: {0} = OrderCloud access token, {1} = IdP access token, {2} = appStartPath, {3} = OrderCloud refresh token, {4} = IdP refresh token (if available). When login is started with response_type=code, token placeholders are left empty and a single-use code (plus state, if app_state was provided) is appended as query parameters instead; exchange the code at /oauth/token using grant_type=authorization_code.</summary>
 		[Required]
 		public string AppStartUrl { get => GetProp<string>("AppStartUrl"); set => SetProp<string>("AppStartUrl", value); }
 		/// <summary>A publicly known URL from the Identity Provider that redirects to a resource where users enter personal credentials.</summary>
